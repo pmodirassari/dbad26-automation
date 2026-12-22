@@ -11,6 +11,17 @@ Alla data, loggar och konfigurationsvärden är fiktiva. Ingen databashanterare 
 
 ## Körinstruktioner
 Komplettera denna del med instruktioner för dina egna skript och playbooks under kursen.
+
+### Övning 1 - Min egen logganalys
+- Jag följde det vi gjorde på lektionen, satte upp en gh repo och kopplade till denna.
+Skriptet följer samma mönster som övningen.
+Genom att köra skriptet analyze-log så skapas, om ett sådant inte redan finns, en katalog med namnet reports.
+Sedan läses loggen som heter database.log.
+Där sökes efter ordet "ERROR" i de situation då det direkt föregås av siffror med mera i början av raden.
+M.a.o. får vi endast träffar på loggar vars kommentar börjar på ERROR.
+Träfflistan sparas i database-errors-filen som finns under katalogen reports.
+
+
 Kör kommandon från projektets rotkatalog om inget annat anges.
 
 Publicera aldrig autentiseringsuppgifter, känslig information eller verkliga personuppgifter.
