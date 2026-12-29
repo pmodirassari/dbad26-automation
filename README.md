@@ -21,6 +21,14 @@ Där sökes efter ordet "ERROR" i de situation då det direkt föregås av siffr
 M.a.o. får vi endast träffar på loggar vars kommentar börjar på ERROR.
 Träfflistan sparas i database-errors-filen som finns under katalogen reports.
 
+### Övning 2 - konfigurationsuppgift
+- jag skapade en skript, startade med shebang och skrev in sed-kommando som skulle utföra den föreslagna ändringen.
+	Skriptet kan köras direkt från roten med bash
+
+### Övning 3 -
+
+
+
 
 Kör kommandon från projektets rotkatalog om inget annat anges.
 
