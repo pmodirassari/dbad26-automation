@@ -1,0 +1,16 @@
+---
+- name: L3 
+  hosts: local
+  gather_facts: false
+  tasks:
+    - name: uppgift 1
+      ansible.builtin.file:
+        path: "{{ playbook_dir }}/../backups/managed"
+        state: directory
+        mode: '0750'
+    - name: uppgift 2
+      ansible.builtin.lineinfile:
+        path: "{{ playbook_dir }}/../config/database.conf"
+        regexp: '^max_connections='
+        line: 'max_connections=150'
+        mode: '0640'
